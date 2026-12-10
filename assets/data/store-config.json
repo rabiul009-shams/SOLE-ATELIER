@@ -1,0 +1,24 @@
+{
+  "storeName": "SOLE ATELIER",
+  "currency": "BDT",
+  "delivery": {
+    "dhaka": 90,
+    "outside": 160,
+    "freeThreshold": 15000
+  },
+  "coupons": {
+    "ATELIER10": {
+      "type": "percent",
+      "value": 10,
+      "minSubtotal": 12000,
+      "maxDiscount": 1800
+    },
+    "WELCOME500": {
+      "type": "fixed",
+      "value": 500,
+      "minSubtotal": 10000
+    }
+  },
+  "maxQuantity": 8,
+  "minQuantity": 1
+}

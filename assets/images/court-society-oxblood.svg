@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title">
+<title id="title">SOLE ATELIER Court Society Oxblood concept sneaker illustration</title>
+<defs>
+ <linearGradient id="upper" x1=".2" y1="0" x2=".85" y2="1"><stop stop-color="#b86879"/><stop offset=".48" stop-color="#782a38"/><stop offset="1" stop-color="#3d1826"/></linearGradient>
+ <linearGradient id="toe" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b86879"/><stop offset="1" stop-color="#782a38"/></linearGradient>
+ <linearGradient id="sole" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffef9"/><stop offset=".5" stop-color="#ddd9cf"/><stop offset="1" stop-color="#969891"/></linearGradient>
+ <linearGradient id="heel" x1="0" x2="1" y1="0" y2=".9"><stop stop-color="#3d1826"/><stop offset="1" stop-color="#3d1826"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c6a585"/><stop offset="1" stop-color="#976f58"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="19"/></filter>
+ <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.8"/></filter>
+ <pattern id="mesh" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)"><path d="M0 0V12 M6 0V12" stroke="#606965" stroke-opacity=".20" stroke-width=".75"/></pattern>
+</defs>
+<rect width="900" height="520" fill="#e8e2d9"/>
+<ellipse cx="450" cy="390" rx="345" ry="60" fill="#782a38" opacity=".075"/>
+<g transform="translate(18,-8) rotate(-12 450 285)">
+<ellipse cx="460" cy="444" rx="340" ry="29" fill="#000" opacity=".25" filter="url(#shadow)"/>
+<!-- outsole -->
+<path d="M86 333 Q72 357 90 385 Q116 417 198 430 L610 442 Q717 455 816 419 L848 405 Q863 389 835 374 L783 355 Q731 341 645 355 L339 359 Q230 330 156 318 Q111 316 86 333Z" fill="#222723" stroke="#151b18" stroke-width="7"/>
+<path d="M87 366 Q134 416 211 414 L620 424 Q762 428 836 391 L846 401 Q753 453 611 442 L206 432 Q108 418 87 379Z" fill="#111714"/>
+<g stroke="#858f84" stroke-width="3" opacity=".85">
+ <path d="M130 409l16-17m20 28 18-17m19 24 18-17m20 24 18-17m21 22 18-17m22 21 18-17m22 20 18-17m22 20 18-17m22 20 18-17m22 19 18-17m22 18 18-17m22 16 18-17m22 15 18-17"/>
+</g>
+<!-- massive sculpted midsole -->
+<path d="M91 326 Q110 315 166 324 L320 346 Q406 357 479 352 L655 347 Q739 336 818 359 Q842 366 839 383 Q830 401 773 410 Q714 427 620 420 L216 408 Q143 403 103 374 Q82 357 91 326Z" fill="url(#sole)" stroke="#a4a6a0" stroke-width="3"/>
+<path d="M109 358 Q244 392 352 380 Q420 372 510 381 Q628 404 782 382" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="7"/>
+<path d="M119 376 Q236 403 381 395 L584 408 Q723 416 808 394" fill="none" stroke="#848981" stroke-opacity=".5" stroke-width="3"/>
+<path d="M543 355 Q603 372 627 409 Q669 406 699 400 Q682 374 654 345" fill="#a4ab9d" opacity=".5"/>
+<path d="M312 371 Q354 367 386 375 M393 377 Q444 373 470 376" stroke="#a3a79d" stroke-width="3" fill="none"/>
+<!-- heel counter -->
+<path d="M112 315 Q92 290 106 231 L143 178 Q166 150 218 170 L303 224 L334 327 Q227 348 112 315Z" fill="url(#heel)" stroke="#343b36" stroke-width="6"/>
+<path d="M123 222 Q167 181 216 201 L294 259" fill="none" stroke="#889089" stroke-width="8" opacity=".8"/>
+<path d="M125 285 Q160 314 225 313" stroke="#c4c8be" stroke-width="3" opacity=".7" fill="none"/>
+<!-- shoe upper body -->
+<path d="M145 180 Q160 154 190 144 Q217 133 252 164 L347 212 Q396 231 429 224 L492 204 Q529 198 558 231 Q630 283 700 306 Q751 320 792 335 Q816 348 811 363 Q770 381 709 383 Q624 385 561 373 Q485 366 411 364 L282 366 Q219 361 166 337 Q136 322 137 286Z" fill="url(#upper)" stroke="#a4aaa1" stroke-width="5"/>
+<!-- toe panel -->
+<path d="M517 235 Q562 238 606 270 Q671 304 727 318 Q789 328 809 352 Q814 369 776 371 Q717 378 665 370 Q600 362 574 343 Q542 321 517 235Z" fill="url(#toe)" stroke="#b3b9b0" stroke-width="3"/>
+<path d="M550 259 Q617 314 713 330" stroke="#aeb5a9" stroke-width="3" fill="none"/>
+<path d="M563 270 Q640 332 752 343" stroke="#8b9991" stroke-opacity=".32" stroke-width="2" fill="none"/>
+<!-- textured quarter -->
+<path d="M292 205 Q351 242 402 243 Q456 241 505 230 L562 319 Q500 347 410 350 Q324 347 270 320Z" fill="#782a38" opacity=".8"/>
+<path d="M292 205 Q351 242 402 243 Q456 241 505 230 L562 319 Q500 347 410 350 Q324 347 270 320Z" fill="url(#mesh)"/>
+<path d="M270 322 Q350 353 409 351 Q490 354 568 326" fill="none" stroke="#7c8980" stroke-width="5" opacity=".58"/>
+<!-- toe stitch -->
+<path d="M538 248 Q563 291 589 311 Q638 349 714 354" fill="none" stroke="#eaece4" stroke-width="3" stroke-dasharray="6 6"/>
+<!-- silhouette overlay -->
+<path d="M177 164 Q217 154 251 196 L321 266 Q350 295 387 298 L467 295 Q494 294 506 309" fill="none" stroke="#eef0e8" stroke-width="9" opacity=".72"/>
+<!-- collar/tongue -->
+<path d="M214 151 Q249 130 291 157 L380 214 Q397 226 393 247 L364 269 Q319 234 263 213 Q219 199 197 180Z" fill="#782a38" stroke="#89928a" stroke-width="4"/>
+<path d="M252 158 Q287 147 310 175 L376 230 L359 249 Q301 211 241 195Z" fill="#3d1826"/>
+<path d="M268 179 L350 238" stroke="#b38c6d" stroke-width="7" stroke-linecap="round"/>
+<!-- lacing strip -->
+<path d="M288 224 Q328 239 355 254 Q408 276 464 259 L489 283 Q434 303 371 292 L288 257Z" fill="#b86879"/>
+<g stroke="#fdfef8" stroke-width="8" stroke-linecap="round"><path d="M308 229 368 270"/><path d="M334 222 395 278"/><path d="M362 227 427 278"/><path d="M389 229 450 271"/></g>
+<g fill="#4a554b"><ellipse cx="309" cy="229" rx="5" ry="4"/><ellipse cx="335" cy="222" rx="5" ry="4"/><ellipse cx="361" cy="227" rx="5" ry="4"/><ellipse cx="389" cy="230" rx="5" ry="4"/></g>
+<!-- original concept medial panel -->
+<path d="M344 292 Q403 310 480 298 L527 278 L497 322 Q430 345 356 325Z" fill="#3d1826"/>
+<path d="M360 312 Q424 327 493 306" fill="none" stroke="url(#gold)" stroke-width="13" stroke-linecap="round"/>
+<path d="M497 306 527 279 519 313 494 333" fill="url(#gold)"/>
+<!-- simple heel panel -->
+<path d="M164 180 Q179 173 200 185 L223 207 L197 235 L157 210Z" fill="#b29a76" opacity=".75"/>
+<!-- collar pull -->
+<path d="M201 166 Q182 146 185 129 Q192 119 209 142" fill="none" stroke="#202824" stroke-width="12" stroke-linecap="round"/>
+<path d="M202 153 196 137" stroke="#b38c6d" stroke-width="4"/>
+<!-- air heel cutout -->
+<path d="M175 365 Q208 358 258 370 Q274 377 267 388 Q259 398 215 393 Q174 390 166 381 Q164 370 175 365Z" fill="#53615a" stroke="#a9b1a5" stroke-width="4"/>
+<path d="M187 374 Q212 371 248 379" fill="none" stroke="#e2ecda" stroke-width="4"/>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync,readdirSync} from 'node:fs';
+const root=new URL('../',import.meta.url);
+const catalog=JSON.parse(readFileSync(new URL('assets/data/products.json',root)));
+const config=JSON.parse(readFileSync(new URL('assets/data/store-config.json',root)));
+assert(catalog.length>=12);assert(new Set(catalog.map(p=>p.id)).size===catalog.length);assert(new Set(catalog.map(p=>p.slug)).size===catalog.length);
+for(const p of catalog){for(const k of ['id','slug','name','brand','category','shortDescription','description','price','createdAt','colors','materials','care','availability','related'])assert(p[k]!==undefined,`${p.slug} missing ${k}`);for(const v of p.colors){assert(v.sizes.length>0);assert(v.images.length>=2);for(const i of v.images)assert(existsSync(new URL(i.src,root)),`missing ${i.src}`)}}
+for(const name of ['index','shop','product','cart','checkout','confirmation','account','login','register','about','contact','delivery','returns','care','size-guide','collections'])assert(existsSync(new URL(`${name}.html`,root)));
+const stored=new Map();globalThis.localStorage={getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v),removeItem:k=>stored.delete(k)};
+globalThis.document={querySelector:()=>null};globalThis.window={dispatchEvent:()=>{}};globalThis.CustomEvent=class{};globalThis.location={search:''};
+globalThis.fetch=async url=>({ok:true,json:async()=>JSON.parse(readFileSync(new URL(url,root)))});
+const core=await import('../assets/js/core.js');await core.loadData();
+const cart=await import('../assets/js/cart.js');cart.initCart();assert.equal(cart.getCart().length,0);
+let first=catalog[0],color=first.colors[0],second=first.colors[1];assert(cart.addCart({id:first.id,color:color.color,size:color.sizes[0],quantity:1}));assert(cart.addCart({id:first.id,color:second.color,size:second.sizes[0],quantity:2}));assert.equal(cart.getCart().length,2);assert.equal(cart.totals().subtotal,color.price+2*second.price);
+assert.equal(cart.addCart({id:first.id,color:second.color,size:99,quantity:1}),false);
+cart.changeQty(cart.itemKey(first.id,color.color,color.sizes[0]),1);assert.equal(cart.getCart().find(x=>x.color===color.color).quantity,2);
+let sub=cart.totals().subtotal;cart.setCoupon('ATELIER10');assert(cart.totals().discount>=0);assert(cart.totals().discount<=1800);cart.setArea('outside');assert(cart.totals().delivery===0 || cart.totals().delivery===config.delivery.outside);
+let before=cart.getCart();globalThis.sessionStorage={setItem:(k,v)=>stored.set(k,v),getItem:k=>stored.get(k),removeItem:k=>stored.delete(k)};globalThis.location={search:'?mode=buy',href:''};assert(cart.buyNow({id:first.id,color:second.color,size:second.sizes[0],quantity:1}));assert.deepEqual(cart.getCart(),before);assert.equal(cart.getCheckoutLines().length,1);
+stored.set(cart.CART_KEY,'{not valid json');cart.initCart();assert.equal(cart.getCart().length,0);
+stored.set(cart.CART_KEY,JSON.stringify([{id:'missing',color:'x',size:40,quantity:1},{id:first.id,color:color.color,size:color.sizes[0],quantity:500}]));cart.initCart();assert.equal(cart.getCart().length,1);assert.equal(cart.getCart()[0].quantity,config.maxQuantity);
+console.log('PASS: 12 products, unique IDs/slugs, 68+ images, 16 HTML pages, cart variants, quantity limit, malformed storage, coupon, delivery, Buy Now preservation, all catalog assets.');

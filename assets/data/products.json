@@ -1,0 +1,1089 @@
+[
+  {
+    "id": "sa-01",
+    "slug": "atelier-one",
+    "name": "Atelier One",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Lifestyle",
+    "shortDescription": "Everyday tailoring, reimagined for the street.",
+    "description": "A refined cupsole silhouette balancing considered proportions with an easy all-day feel. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 9850,
+    "createdAt": "2026-11-26",
+    "colors": [
+      {
+        "color": "Ivory",
+        "swatch": "#e9e2d3",
+        "sizes": [
+          38,
+          39,
+          40,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 9850,
+        "images": [
+          {
+            "src": "assets/images/atelier-one-ivory.svg",
+            "alt": "Atelier One in Ivory, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/atelier-one-ivory-detail.svg",
+            "alt": "Atelier One in Ivory, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Burgundy",
+        "swatch": "#733947",
+        "sizes": [
+          38,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 9850,
+        "images": [
+          {
+            "src": "assets/images/atelier-one-burgundy.svg",
+            "alt": "Atelier One in Burgundy, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/atelier-one-burgundy-detail.svg",
+            "alt": "Atelier One in Burgundy, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Onyx",
+        "swatch": "#3d4142",
+        "sizes": [
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 9850,
+        "images": [
+          {
+            "src": "assets/images/atelier-one-onyx.svg",
+            "alt": "Atelier One in Onyx, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/atelier-one-onyx-detail.svg",
+            "alt": "Atelier One in Onyx, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "fabric upper (concept)",
+      "synthetic trim (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-02",
+      "sa-04",
+      "sa-06"
+    ]
+  },
+  {
+    "id": "sa-02",
+    "slug": "monogram-low",
+    "name": "Monogram Low",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Minimal",
+    "shortDescription": "The quiet confidence of a clean low-top.",
+    "description": "Minimal paneling, considered shape and tonal details create an understated essential. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 11200,
+    "createdAt": "2026-11-18",
+    "colors": [
+      {
+        "color": "Chalk",
+        "swatch": "#f2ede5",
+        "sizes": [
+          38,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 11200,
+        "images": [
+          {
+            "src": "assets/images/monogram-low-chalk.svg",
+            "alt": "Monogram Low in Chalk, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/monogram-low-chalk-detail.svg",
+            "alt": "Monogram Low in Chalk, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Graphite",
+        "swatch": "#777778",
+        "sizes": [
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 11200,
+        "images": [
+          {
+            "src": "assets/images/monogram-low-graphite.svg",
+            "alt": "Monogram Low in Graphite, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/monogram-low-graphite-detail.svg",
+            "alt": "Monogram Low in Graphite, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "swatch": "#c6af90",
+        "sizes": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "price": 11200,
+        "images": [
+          {
+            "src": "assets/images/monogram-low-sand.svg",
+            "alt": "Monogram Low in Sand, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/monogram-low-sand-detail.svg",
+            "alt": "Monogram Low in Sand, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "textile and synthetic panels (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-03",
+      "sa-05",
+      "sa-07"
+    ]
+  },
+  {
+    "id": "sa-03",
+    "slug": "arc-runner",
+    "name": "Arc Runner",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Running",
+    "shortDescription": "A dynamic running-inspired daily rotation.",
+    "description": "A sculpted profile meets responsive-looking geometry for a modern urban running aesthetic. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 12900,
+    "createdAt": "2026-11-12",
+    "colors": [
+      {
+        "color": "Silver",
+        "swatch": "#afb8bb",
+        "sizes": [
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 12900,
+        "images": [
+          {
+            "src": "assets/images/arc-runner-silver.svg",
+            "alt": "Arc Runner in Silver, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/arc-runner-silver-detail.svg",
+            "alt": "Arc Runner in Silver, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Ink",
+        "swatch": "#3b4659",
+        "sizes": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "price": 12900,
+        "images": [
+          {
+            "src": "assets/images/arc-runner-ink.svg",
+            "alt": "Arc Runner in Ink, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/arc-runner-ink-detail.svg",
+            "alt": "Arc Runner in Ink, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Clay",
+        "swatch": "#bb8271",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45
+        ],
+        "price": 12900,
+        "images": [
+          {
+            "src": "assets/images/arc-runner-clay.svg",
+            "alt": "Arc Runner in Clay, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/arc-runner-clay-detail.svg",
+            "alt": "Arc Runner in Clay, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "synthetic mesh-style upper (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-04",
+      "sa-06",
+      "sa-08"
+    ]
+  },
+  {
+    "id": "sa-04",
+    "slug": "court-society",
+    "name": "Court Society",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Basketball",
+    "shortDescription": "A heritage court attitude, finely edited.",
+    "description": "High-impact retro court proportions with carefully considered finishing and contrast. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 13750,
+    "createdAt": "2026-11-02",
+    "colors": [
+      {
+        "color": "Cream",
+        "swatch": "#eee0c6",
+        "sizes": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "price": 13750,
+        "images": [
+          {
+            "src": "assets/images/court-society-cream.svg",
+            "alt": "Court Society in Cream, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/court-society-cream-detail.svg",
+            "alt": "Court Society in Cream, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Oxblood",
+        "swatch": "#782a38",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45
+        ],
+        "price": 13750,
+        "images": [
+          {
+            "src": "assets/images/court-society-oxblood.svg",
+            "alt": "Court Society in Oxblood, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/court-society-oxblood-detail.svg",
+            "alt": "Court Society in Oxblood, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "swatch": "#474341",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45
+        ],
+        "price": 13750,
+        "images": [
+          {
+            "src": "assets/images/court-society-black.svg",
+            "alt": "Court Society in Black, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/court-society-black-detail.svg",
+            "alt": "Court Society in Black, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "synthetic leather-style panels (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-05",
+      "sa-07",
+      "sa-09"
+    ]
+  },
+  {
+    "id": "sa-05",
+    "slug": "forma-02",
+    "name": "Forma 02",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Lifestyle",
+    "shortDescription": "Soft volume. Sharp perspective.",
+    "description": "An easy-to-style chunky sole profile inspired by contemporary wardrobe staples. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 10800,
+    "createdAt": "2026-10-21",
+    "colors": [
+      {
+        "color": "Bone",
+        "swatch": "#d7d1c4",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45
+        ],
+        "price": 10800,
+        "images": [
+          {
+            "src": "assets/images/forma-02-bone.svg",
+            "alt": "Forma 02 in Bone, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/forma-02-bone-detail.svg",
+            "alt": "Forma 02 in Bone, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Olive",
+        "swatch": "#899077",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45
+        ],
+        "price": 10800,
+        "images": [
+          {
+            "src": "assets/images/forma-02-olive.svg",
+            "alt": "Forma 02 in Olive, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/forma-02-olive-detail.svg",
+            "alt": "Forma 02 in Olive, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "swatch": "#474341",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45
+        ],
+        "price": 10800,
+        "images": [
+          {
+            "src": "assets/images/forma-02-black.svg",
+            "alt": "Forma 02 in Black, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/forma-02-black-detail.svg",
+            "alt": "Forma 02 in Black, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "textile and synthetic panels (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-06",
+      "sa-08",
+      "sa-10"
+    ]
+  },
+  {
+    "id": "sa-06",
+    "slug": "night-gallery",
+    "name": "Night Gallery",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Limited Edition",
+    "shortDescription": "A darker expression of everyday luxury.",
+    "description": "A limited-concept monochrome edit featuring sculpted panels and a strong visual stance. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 16500,
+    "createdAt": "2026-10-15",
+    "colors": [
+      {
+        "color": "Obsidian",
+        "swatch": "#333a3b",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45
+        ],
+        "price": 16500,
+        "images": [
+          {
+            "src": "assets/images/night-gallery-obsidian.svg",
+            "alt": "Night Gallery in Obsidian, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/night-gallery-obsidian-detail.svg",
+            "alt": "Night Gallery in Obsidian, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Burgundy",
+        "swatch": "#733947",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45
+        ],
+        "price": 17000,
+        "images": [
+          {
+            "src": "assets/images/night-gallery-burgundy.svg",
+            "alt": "Night Gallery in Burgundy, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/night-gallery-burgundy-detail.svg",
+            "alt": "Night Gallery in Burgundy, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "synthetic panels (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-07",
+      "sa-09",
+      "sa-11"
+    ]
+  },
+  {
+    "id": "sa-07",
+    "slug": "latitude-knit",
+    "name": "Latitude Knit",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Running",
+    "shortDescription": "Lightness is a point of view.",
+    "description": "An airy knit-inspired silhouette for those who move between work, streets and weekends. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 11900,
+    "createdAt": "2026-09-28",
+    "colors": [
+      {
+        "color": "Stone",
+        "swatch": "#adb2ad",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45
+        ],
+        "price": 11900,
+        "images": [
+          {
+            "src": "assets/images/latitude-knit-stone.svg",
+            "alt": "Latitude Knit in Stone, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/latitude-knit-stone-detail.svg",
+            "alt": "Latitude Knit in Stone, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Navy",
+        "swatch": "#4c5979",
+        "sizes": [
+          38,
+          39,
+          40,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 11900,
+        "images": [
+          {
+            "src": "assets/images/latitude-knit-navy.svg",
+            "alt": "Latitude Knit in Navy, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/latitude-knit-navy-detail.svg",
+            "alt": "Latitude Knit in Navy, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Ice",
+        "swatch": "#cfdbd9",
+        "sizes": [
+          38,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 11900,
+        "images": [
+          {
+            "src": "assets/images/latitude-knit-ice.svg",
+            "alt": "Latitude Knit in Ice, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/latitude-knit-ice-detail.svg",
+            "alt": "Latitude Knit in Ice, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "knit-style textile (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-08",
+      "sa-10",
+      "sa-12"
+    ]
+  },
+  {
+    "id": "sa-08",
+    "slug": "studio-court",
+    "name": "Studio Court",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Basketball",
+    "shortDescription": "An iconic court line with studio polish.",
+    "description": "Classic basketball language is distilled into an expressive, versatile modern concept. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 14500,
+    "createdAt": "2026-09-15",
+    "colors": [
+      {
+        "color": "White",
+        "swatch": "#f6f2e9",
+        "sizes": [
+          38,
+          39,
+          40,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 14500,
+        "images": [
+          {
+            "src": "assets/images/studio-court-white.svg",
+            "alt": "Studio Court in White, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/studio-court-white-detail.svg",
+            "alt": "Studio Court in White, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Rust",
+        "swatch": "#a95f43",
+        "sizes": [
+          38,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 14500,
+        "images": [
+          {
+            "src": "assets/images/studio-court-rust.svg",
+            "alt": "Studio Court in Rust, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/studio-court-rust-detail.svg",
+            "alt": "Studio Court in Rust, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Graphite",
+        "swatch": "#777778",
+        "sizes": [
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 14500,
+        "images": [
+          {
+            "src": "assets/images/studio-court-graphite.svg",
+            "alt": "Studio Court in Graphite, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/studio-court-graphite-detail.svg",
+            "alt": "Studio Court in Graphite, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "synthetic panels (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-09",
+      "sa-11",
+      "sa-01"
+    ]
+  },
+  {
+    "id": "sa-09",
+    "slug": "pure-form",
+    "name": "Pure Form",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Minimal",
+    "shortDescription": "Less detail. More intention.",
+    "description": "Discreet proportions and a soft neutral palette make an easy everyday companion. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 9250,
+    "createdAt": "2026-08-22",
+    "colors": [
+      {
+        "color": "Pearl",
+        "swatch": "#ebe9e5",
+        "sizes": [
+          38,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 9250,
+        "images": [
+          {
+            "src": "assets/images/pure-form-pearl.svg",
+            "alt": "Pure Form in Pearl, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/pure-form-pearl-detail.svg",
+            "alt": "Pure Form in Pearl, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Taupe",
+        "swatch": "#b6a295",
+        "sizes": [
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 9250,
+        "images": [
+          {
+            "src": "assets/images/pure-form-taupe.svg",
+            "alt": "Pure Form in Taupe, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/pure-form-taupe-detail.svg",
+            "alt": "Pure Form in Taupe, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Noir",
+        "swatch": "#302f32",
+        "sizes": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "price": 9250,
+        "images": [
+          {
+            "src": "assets/images/pure-form-noir.svg",
+            "alt": "Pure Form in Noir, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/pure-form-noir-detail.svg",
+            "alt": "Pure Form in Noir, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "synthetic textile (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-10",
+      "sa-12",
+      "sa-02"
+    ]
+  },
+  {
+    "id": "sa-10",
+    "slug": "trackline-90",
+    "name": "Trackline 90",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Lifestyle",
+    "shortDescription": "The spirit of the nineties, refined.",
+    "description": "A nostalgic running aesthetic with considered color blocking and a modern silhouette. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 10750,
+    "createdAt": "2026-08-09",
+    "colors": [
+      {
+        "color": "Ash",
+        "swatch": "#b0aba3",
+        "sizes": [
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "price": 10750,
+        "images": [
+          {
+            "src": "assets/images/trackline-90-ash.svg",
+            "alt": "Trackline 90 in Ash, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/trackline-90-ash-detail.svg",
+            "alt": "Trackline 90 in Ash, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Wine",
+        "swatch": "#743b4d",
+        "sizes": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "price": 10750,
+        "images": [
+          {
+            "src": "assets/images/trackline-90-wine.svg",
+            "alt": "Trackline 90 in Wine, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/trackline-90-wine-detail.svg",
+            "alt": "Trackline 90 in Wine, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Forest",
+        "swatch": "#5b705d",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45
+        ],
+        "price": 10750,
+        "images": [
+          {
+            "src": "assets/images/trackline-90-forest.svg",
+            "alt": "Trackline 90 in Forest, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/trackline-90-forest-detail.svg",
+            "alt": "Trackline 90 in Forest, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "textile and synthetic layers (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-11",
+      "sa-01",
+      "sa-03"
+    ]
+  },
+  {
+    "id": "sa-11",
+    "slug": "edition-rouge",
+    "name": "Edition Rouge",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Limited Edition",
+    "shortDescription": "A collector-inspired statement.",
+    "description": "A striking burgundy-led concept designed for expressive outfits and evening city life. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 17800,
+    "createdAt": "2026-07-16",
+    "colors": [
+      {
+        "color": "Garnet",
+        "swatch": "#822e3f",
+        "sizes": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "price": 17800,
+        "images": [
+          {
+            "src": "assets/images/edition-rouge-garnet.svg",
+            "alt": "Edition Rouge in Garnet, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/edition-rouge-garnet-detail.svg",
+            "alt": "Edition Rouge in Garnet, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "swatch": "#474341",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45
+        ],
+        "price": 18300,
+        "images": [
+          {
+            "src": "assets/images/edition-rouge-black.svg",
+            "alt": "Edition Rouge in Black, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/edition-rouge-black-detail.svg",
+            "alt": "Edition Rouge in Black, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "synthetic upper (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-12",
+      "sa-02",
+      "sa-04"
+    ]
+  },
+  {
+    "id": "sa-12",
+    "slug": "pace-reserve",
+    "name": "Pace Reserve",
+    "brand": "SOLE ATELIER / Original Concept",
+    "category": "Running",
+    "shortDescription": "Built for your daily rhythm.",
+    "description": "A technical-inspired urban runner with elegant contemporary shaping. The illustration and specifications are conceptual demonstration content, not a manufactured or stocked item.",
+    "price": 13400,
+    "createdAt": "2026-07-05",
+    "colors": [
+      {
+        "color": "Cream",
+        "swatch": "#eee0c6",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45
+        ],
+        "price": 13400,
+        "images": [
+          {
+            "src": "assets/images/pace-reserve-cream.svg",
+            "alt": "Pace Reserve in Cream, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/pace-reserve-cream-detail.svg",
+            "alt": "Pace Reserve in Cream, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Midnight",
+        "swatch": "#384458",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45
+        ],
+        "price": 13400,
+        "images": [
+          {
+            "src": "assets/images/pace-reserve-midnight.svg",
+            "alt": "Pace Reserve in Midnight, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/pace-reserve-midnight-detail.svg",
+            "alt": "Pace Reserve in Midnight, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      },
+      {
+        "color": "Moss",
+        "swatch": "#7c8770",
+        "sizes": [
+          38,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45
+        ],
+        "price": 13400,
+        "images": [
+          {
+            "src": "assets/images/pace-reserve-moss.svg",
+            "alt": "Pace Reserve in Moss, original concept sneaker side-profile artwork"
+          },
+          {
+            "src": "assets/images/pace-reserve-moss-detail.svg",
+            "alt": "Pace Reserve in Moss, enlarged close-up of the concept upper and laces"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      "mesh-style synthetic upper (concept)"
+    ],
+    "care": "Brush away dry dirt with a soft cloth. Spot-clean gently; air dry away from direct sunlight. Sample guidance only.",
+    "availability": "Demo concept — not available for real purchase",
+    "related": [
+      "sa-01",
+      "sa-03",
+      "sa-05"
+    ]
+  }
+]
